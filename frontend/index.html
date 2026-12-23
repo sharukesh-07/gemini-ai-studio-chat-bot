@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Gemini AI Studio - AI Chat and Image Generation">
+
+    <title>Gemini AI Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h2>✦ Gemini AI Studio</h2>
+
+            <button type="button" id="clearBtn">
+                Clear Chat
+            </button>
+
+        </header>
+
+
+        <!-- NAVIGATION TABS -->
+        <nav class="tabs" aria-label="Main navigation">
+
+            <button type="button" class="tab-btn active" id="chatTab" aria-controls="chatSection" aria-selected="true">
+
+                💬 AI Chat
+
+            </button>
+
+            <button type="button" class="tab-btn" id="imageTab" aria-controls="imageSection" aria-selected="false">
+
+                🎨 Image Generator
+
+            </button>
+
+        </nav>
+
+
+        <!-- CHAT SECTION -->
+        <section id="chatSection" class="tab-content active">
+
+            <main id="chatMessages" class="chat-messages" aria-live="polite">
+
+                <div class="welcome">
+
+                    <h1>Hello! 👋</h1>
+
+                    <p>
+                        I'm your Gemini AI assistant.
+                        How can I help you today?
+                    </p>
+
+                </div>
+
+            </main>
+
+
+            <!-- CHAT INPUT -->
+            <form id="chatForm" class="input-area">
+
+                <input type="text" id="userInput" placeholder="Ask Gemini anything..." autocomplete="off"
+                    aria-label="Enter your message" required>
+
+                <button type="submit" id="sendBtn" aria-label="Send message">
+
+                    ➤
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- IMAGE GENERATOR SECTION -->
+        <section id="imageSection" class="tab-content">
+
+            <div class="image-generator">
+
+
+                <!-- IMAGE HEADING -->
+                <div class="image-heading">
+
+                    <h1>🎨 AI Image Generator</h1>
+
+                    <p>
+                        Turn your imagination into reality
+                        with Pollinations AI.
+                    </p>
+
+                </div>
+
+
+                <!-- IMAGE PROMPT FORM -->
+                <form id="imageForm">
+
+                    <textarea id="imagePrompt"
+                        placeholder="Describe the image you want to create... Example: A futuristic city with neon lights, cinematic 4K..."
+                        aria-label="Describe the image you want to generate" required></textarea>
+
+                    <button type="submit" id="generateBtn">
+
+                        ✨ Generate Image
+
+                    </button>
+
+                </form>
+
+
+                <!-- IMAGE RESULT -->
+                <div id="imageResult" class="image-result" aria-live="polite">
+
+                    <div class="image-placeholder">
+
+                        <span>🖼️</span>
+
+                        <h3>
+                            Your generated image will appear here
+                        </h3>
+
+                        <p>
+                            Enter a prompt to get started.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            Powered by Google Gemini AI & Pollinations AI
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
